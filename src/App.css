@@ -1,0 +1,7 @@
+header{
+    display:flex;
+    padding: 10px;
+    border-bottom: 1px solid gray;
+    gap: 2rem;
+    margin-bottom: 20px;
+}
