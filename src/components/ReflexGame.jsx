@@ -3,6 +3,7 @@ import { useState, useRef } from 'react';
 
 export default function ReflexGame() {
     const [status, setStatus] = useState("waiting");
+    const [score, setScore] = useState(0);
     const timeStart = useRef(null);
     const startGame = () => {
         setStatus("waiting");
@@ -18,6 +19,7 @@ export default function ReflexGame() {
             setStatus("idle");
             const reactionTime = Date.now() - timeStart.current;
             console.log(`Reaction time: ${reactionTime} ms`);
+            setScore(reactionTime);
         }
     };
 
@@ -27,7 +29,7 @@ export default function ReflexGame() {
             <p>Click the button as fast as you can!</p>
             <button onClick={startGame}>Start Game</button>
             <div className={`target ${status}`} onClick={targetFire}></div>
-            <div className="score">Score: 0</div>
+            <div className="score">Reaction Time: {score} ms</div>
         </div>
     );
 }
