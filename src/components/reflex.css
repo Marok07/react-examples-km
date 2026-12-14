@@ -70,6 +70,10 @@ button:hover {
     background: #cbd6e4;
 }
 
+.target.false-start {
+    background: #e74c3c;
+}
+
 .message {
     min-height: 24px;
     font-size: 18px;
